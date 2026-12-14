@@ -1,0 +1,9 @@
+# HTTPS otomatis. Ganti anbi.contoh.id dengan domain Anda, lalu jalankan: caddy run
+# (Google Form hanya dapat mengirim nilai ke alamat HTTPS publik; mikrofon juga butuh HTTPS.)
+anbi.contoh.id {
+	encode gzip
+	request_body {
+		max_size 70MB
+	}
+	reverse_proxy localhost:8080
+}

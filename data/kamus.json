@@ -1,0 +1,2923 @@
+[
+ {
+  "ar": "كِتَابٌ",
+  "arti": "buku",
+  "jenis": "isim",
+  "akar": "ك-ت-ب"
+ },
+ {
+  "ar": "قَلَمٌ",
+  "arti": "pena",
+  "jenis": "isim",
+  "akar": "ق-ل-م"
+ },
+ {
+  "ar": "مَدْرَسَةٌ",
+  "arti": "sekolah",
+  "jenis": "isim",
+  "akar": "د-ر-س"
+ },
+ {
+  "ar": "مَسْجِدٌ",
+  "arti": "masjid",
+  "jenis": "isim",
+  "akar": "س-ج-د"
+ },
+ {
+  "ar": "بَيْتٌ",
+  "arti": "rumah",
+  "jenis": "isim",
+  "akar": "ب-ي-ت"
+ },
+ {
+  "ar": "فَصْلٌ",
+  "arti": "kelas / bab",
+  "jenis": "isim",
+  "akar": "ف-ص-ل"
+ },
+ {
+  "ar": "سَبُّورَةٌ",
+  "arti": "papan tulis",
+  "jenis": "isim"
+ },
+ {
+  "ar": "مَكْتَبٌ",
+  "arti": "meja tulis / kantor",
+  "jenis": "isim",
+  "akar": "ك-ت-ب"
+ },
+ {
+  "ar": "كُرْسِيٌّ",
+  "arti": "kursi",
+  "jenis": "isim",
+  "akar": "ك-ر-س"
+ },
+ {
+  "ar": "نَافِذَةٌ",
+  "arti": "jendela",
+  "jenis": "isim",
+  "akar": "ن-ف-ذ"
+ },
+ {
+  "ar": "بَابٌ",
+  "arti": "pintu",
+  "jenis": "isim",
+  "akar": "ب-و-ب"
+ },
+ {
+  "ar": "حَقِيبَةٌ",
+  "arti": "tas",
+  "jenis": "isim",
+  "akar": "ح-ق-ب"
+ },
+ {
+  "ar": "مَكْتَبَةٌ",
+  "arti": "perpustakaan / toko buku",
+  "jenis": "isim",
+  "akar": "ك-ت-ب"
+ },
+ {
+  "ar": "سُوقٌ",
+  "arti": "pasar",
+  "jenis": "isim",
+  "akar": "س-و-ق"
+ },
+ {
+  "ar": "مُسْتَشْفًى",
+  "arti": "rumah sakit",
+  "jenis": "isim",
+  "akar": "ش-ف-ي"
+ },
+ {
+  "ar": "شَارِعٌ",
+  "arti": "jalan",
+  "jenis": "isim",
+  "akar": "ش-ر-ع"
+ },
+ {
+  "ar": "مَدِينَةٌ",
+  "arti": "kota",
+  "jenis": "isim",
+  "akar": "م-د-ن"
+ },
+ {
+  "ar": "قَرْيَةٌ",
+  "arti": "desa",
+  "jenis": "isim",
+  "akar": "ق-ر-ي"
+ },
+ {
+  "ar": "بَلَدٌ",
+  "arti": "negeri",
+  "jenis": "isim",
+  "akar": "ب-ل-د"
+ },
+ {
+  "ar": "سَيَّارَةٌ",
+  "arti": "mobil",
+  "jenis": "isim",
+  "akar": "س-ي-ر"
+ },
+ {
+  "ar": "طَعَامٌ",
+  "arti": "makanan",
+  "jenis": "isim",
+  "akar": "ط-ع-م"
+ },
+ {
+  "ar": "مَاءٌ",
+  "arti": "air",
+  "jenis": "isim",
+  "akar": "م-و-ه"
+ },
+ {
+  "ar": "خُبْزٌ",
+  "arti": "roti",
+  "jenis": "isim",
+  "akar": "خ-ب-ز"
+ },
+ {
+  "ar": "لَبَنٌ",
+  "arti": "susu",
+  "jenis": "isim",
+  "akar": "ل-ب-ن"
+ },
+ {
+  "ar": "تَمْرٌ",
+  "arti": "kurma",
+  "jenis": "isim",
+  "akar": "ت-م-ر"
+ },
+ {
+  "ar": "شَجَرَةٌ",
+  "arti": "pohon",
+  "jenis": "isim",
+  "akar": "ش-ج-ر"
+ },
+ {
+  "ar": "جَبَلٌ",
+  "arti": "gunung",
+  "jenis": "isim",
+  "akar": "ج-ب-ل"
+ },
+ {
+  "ar": "بَحْرٌ",
+  "arti": "laut",
+  "jenis": "isim",
+  "akar": "ب-ح-ر"
+ },
+ {
+  "ar": "نَهْرٌ",
+  "arti": "sungai",
+  "jenis": "isim",
+  "akar": "ن-ه-ر"
+ },
+ {
+  "ar": "شَمْسٌ",
+  "arti": "matahari",
+  "jenis": "isim",
+  "akar": "ش-م-س"
+ },
+ {
+  "ar": "قَمَرٌ",
+  "arti": "bulan (benda langit)",
+  "jenis": "isim",
+  "akar": "ق-م-ر"
+ },
+ {
+  "ar": "سَمَاءٌ",
+  "arti": "langit",
+  "jenis": "isim",
+  "akar": "س-م-و"
+ },
+ {
+  "ar": "أَرْضٌ",
+  "arti": "bumi / tanah",
+  "jenis": "isim",
+  "akar": "أ-ر-ض"
+ },
+ {
+  "ar": "نُورٌ",
+  "arti": "cahaya",
+  "jenis": "isim",
+  "akar": "ن-و-ر"
+ },
+ {
+  "ar": "رَجُلٌ",
+  "arti": "laki-laki",
+  "jenis": "isim",
+  "akar": "ر-ج-ل"
+ },
+ {
+  "ar": "امْرَأَةٌ",
+  "arti": "perempuan",
+  "jenis": "isim",
+  "akar": "م-ر-أ"
+ },
+ {
+  "ar": "وَلَدٌ",
+  "arti": "anak laki-laki",
+  "jenis": "isim",
+  "akar": "و-ل-د"
+ },
+ {
+  "ar": "بِنْتٌ",
+  "arti": "anak perempuan",
+  "jenis": "isim",
+  "akar": "ب-ن-ت"
+ },
+ {
+  "ar": "أَبٌ",
+  "arti": "ayah",
+  "jenis": "isim",
+  "akar": "أ-ب-و"
+ },
+ {
+  "ar": "أُمٌّ",
+  "arti": "ibu",
+  "jenis": "isim",
+  "akar": "أ-م-م"
+ },
+ {
+  "ar": "أَخٌ",
+  "arti": "saudara laki-laki",
+  "jenis": "isim",
+  "akar": "أ-خ-و"
+ },
+ {
+  "ar": "أُخْتٌ",
+  "arti": "saudara perempuan",
+  "jenis": "isim",
+  "akar": "أ-خ-و"
+ },
+ {
+  "ar": "جَدٌّ",
+  "arti": "kakek",
+  "jenis": "isim",
+  "akar": "ج-د-د"
+ },
+ {
+  "ar": "صَدِيقٌ",
+  "arti": "teman",
+  "jenis": "isim",
+  "akar": "ص-د-ق"
+ },
+ {
+  "ar": "طَالِبٌ",
+  "arti": "pelajar (laki-laki)",
+  "jenis": "isim",
+  "akar": "ط-ل-ب"
+ },
+ {
+  "ar": "مُدَرِّسٌ",
+  "arti": "guru (laki-laki)",
+  "jenis": "isim",
+  "akar": "د-ر-س"
+ },
+ {
+  "ar": "أُسْتَاذٌ",
+  "arti": "ustadz / profesor",
+  "jenis": "isim"
+ },
+ {
+  "ar": "طَبِيبٌ",
+  "arti": "dokter",
+  "jenis": "isim",
+  "akar": "ط-ب-ب"
+ },
+ {
+  "ar": "مُسْلِمٌ",
+  "arti": "muslim",
+  "jenis": "isim",
+  "akar": "س-ل-م"
+ },
+ {
+  "ar": "رَأْسٌ",
+  "arti": "kepala",
+  "jenis": "isim",
+  "akar": "ر-أ-س"
+ },
+ {
+  "ar": "عَيْنٌ",
+  "arti": "mata",
+  "jenis": "isim",
+  "akar": "ع-ي-ن"
+ },
+ {
+  "ar": "أُذُنٌ",
+  "arti": "telinga",
+  "jenis": "isim",
+  "akar": "أ-ذ-ن"
+ },
+ {
+  "ar": "يَدٌ",
+  "arti": "tangan",
+  "jenis": "isim",
+  "akar": "ي-د-ي"
+ },
+ {
+  "ar": "رِجْلٌ",
+  "arti": "kaki",
+  "jenis": "isim",
+  "akar": "ر-ج-ل"
+ },
+ {
+  "ar": "قَلْبٌ",
+  "arti": "hati / jantung",
+  "jenis": "isim",
+  "akar": "ق-ل-ب"
+ },
+ {
+  "ar": "لِسَانٌ",
+  "arti": "lidah / bahasa",
+  "jenis": "isim",
+  "akar": "ل-س-ن"
+ },
+ {
+  "ar": "وَجْهٌ",
+  "arti": "wajah",
+  "jenis": "isim",
+  "akar": "و-ج-ه"
+ },
+ {
+  "ar": "فَمٌ",
+  "arti": "mulut",
+  "jenis": "isim",
+  "akar": "ف-و-ه"
+ },
+ {
+  "ar": "يَوْمٌ",
+  "arti": "hari",
+  "jenis": "isim",
+  "akar": "ي-و-م"
+ },
+ {
+  "ar": "لَيْلٌ",
+  "arti": "malam",
+  "jenis": "isim",
+  "akar": "ل-ي-ل"
+ },
+ {
+  "ar": "نَهَارٌ",
+  "arti": "siang",
+  "jenis": "isim",
+  "akar": "ن-ه-ر"
+ },
+ {
+  "ar": "صَبَاحٌ",
+  "arti": "pagi",
+  "jenis": "isim",
+  "akar": "ص-ب-ح"
+ },
+ {
+  "ar": "مَسَاءٌ",
+  "arti": "sore / petang",
+  "jenis": "isim",
+  "akar": "م-س-و"
+ },
+ {
+  "ar": "سَنَةٌ",
+  "arti": "tahun",
+  "jenis": "isim",
+  "akar": "س-ن-و"
+ },
+ {
+  "ar": "شَهْرٌ",
+  "arti": "bulan (kalender)",
+  "jenis": "isim",
+  "akar": "ش-ه-ر"
+ },
+ {
+  "ar": "أُسْبُوعٌ",
+  "arti": "pekan",
+  "jenis": "isim",
+  "akar": "س-ب-ع"
+ },
+ {
+  "ar": "سَاعَةٌ",
+  "arti": "jam / saat",
+  "jenis": "isim",
+  "akar": "س-و-ع"
+ },
+ {
+  "ar": "وَقْتٌ",
+  "arti": "waktu",
+  "jenis": "isim",
+  "akar": "و-ق-ت"
+ },
+ {
+  "ar": "عِلْمٌ",
+  "arti": "ilmu",
+  "jenis": "isim",
+  "akar": "ع-ل-م"
+ },
+ {
+  "ar": "صَلَاةٌ",
+  "arti": "shalat",
+  "jenis": "isim",
+  "akar": "ص-ل-و"
+ },
+ {
+  "ar": "صَوْمٌ",
+  "arti": "puasa",
+  "jenis": "isim",
+  "akar": "ص-و-م"
+ },
+ {
+  "ar": "زَكَاةٌ",
+  "arti": "zakat",
+  "jenis": "isim",
+  "akar": "ز-ك-و"
+ },
+ {
+  "ar": "حَجٌّ",
+  "arti": "haji",
+  "jenis": "isim",
+  "akar": "ح-ج-ج"
+ },
+ {
+  "ar": "قُرْآنٌ",
+  "arti": "Al-Qur'an",
+  "jenis": "isim",
+  "akar": "ق-ر-أ"
+ },
+ {
+  "ar": "دِينٌ",
+  "arti": "agama",
+  "jenis": "isim",
+  "akar": "د-ي-ن"
+ },
+ {
+  "ar": "إِيمَانٌ",
+  "arti": "iman",
+  "jenis": "isim",
+  "akar": "أ-م-ن"
+ },
+ {
+  "ar": "رَبٌّ",
+  "arti": "Tuhan / pemelihara",
+  "jenis": "isim",
+  "akar": "ر-ب-ب"
+ },
+ {
+  "ar": "نَبِيٌّ",
+  "arti": "nabi",
+  "jenis": "isim",
+  "akar": "ن-ب-أ"
+ },
+ {
+  "ar": "رَسُولٌ",
+  "arti": "rasul / utusan",
+  "jenis": "isim",
+  "akar": "ر-س-ل"
+ },
+ {
+  "ar": "جَنَّةٌ",
+  "arti": "surga",
+  "jenis": "isim",
+  "akar": "ج-ن-ن"
+ },
+ {
+  "ar": "نَارٌ",
+  "arti": "api / neraka",
+  "jenis": "isim",
+  "akar": "ن-و-ر"
+ },
+ {
+  "ar": "دُعَاءٌ",
+  "arti": "doa",
+  "jenis": "isim",
+  "akar": "د-ع-و"
+ },
+ {
+  "ar": "سُورَةٌ",
+  "arti": "surat (Al-Qur'an)",
+  "jenis": "isim",
+  "akar": "س-و-ر"
+ },
+ {
+  "ar": "آيَةٌ",
+  "arti": "ayat / tanda",
+  "jenis": "isim",
+  "akar": "أ-ي-ي"
+ },
+ {
+  "ar": "لُغَةٌ",
+  "arti": "bahasa",
+  "jenis": "isim",
+  "akar": "ل-غ-و"
+ },
+ {
+  "ar": "كَلِمَةٌ",
+  "arti": "kata",
+  "jenis": "isim",
+  "akar": "ك-ل-م"
+ },
+ {
+  "ar": "جُمْلَةٌ",
+  "arti": "kalimat",
+  "jenis": "isim",
+  "akar": "ج-م-ل"
+ },
+ {
+  "ar": "دَرْسٌ",
+  "arti": "pelajaran",
+  "jenis": "isim",
+  "akar": "د-ر-س"
+ },
+ {
+  "ar": "سُؤَالٌ",
+  "arti": "pertanyaan",
+  "jenis": "isim",
+  "akar": "س-أ-ل"
+ },
+ {
+  "ar": "جَوَابٌ",
+  "arti": "jawaban",
+  "jenis": "isim",
+  "akar": "ج-و-ب"
+ },
+ {
+  "ar": "كَبِيرٌ",
+  "arti": "besar",
+  "jenis": "isim",
+  "akar": "ك-ب-ر"
+ },
+ {
+  "ar": "صَغِيرٌ",
+  "arti": "kecil",
+  "jenis": "isim",
+  "akar": "ص-غ-ر"
+ },
+ {
+  "ar": "جَدِيدٌ",
+  "arti": "baru",
+  "jenis": "isim",
+  "akar": "ج-د-د"
+ },
+ {
+  "ar": "قَدِيمٌ",
+  "arti": "lama",
+  "jenis": "isim",
+  "akar": "ق-د-م"
+ },
+ {
+  "ar": "جَمِيلٌ",
+  "arti": "indah",
+  "jenis": "isim",
+  "akar": "ج-م-ل"
+ },
+ {
+  "ar": "طَوِيلٌ",
+  "arti": "panjang / tinggi",
+  "jenis": "isim",
+  "akar": "ط-و-ل"
+ },
+ {
+  "ar": "قَصِيرٌ",
+  "arti": "pendek",
+  "jenis": "isim",
+  "akar": "ق-ص-ر"
+ },
+ {
+  "ar": "كَثِيرٌ",
+  "arti": "banyak",
+  "jenis": "isim",
+  "akar": "ك-ث-ر"
+ },
+ {
+  "ar": "قَلِيلٌ",
+  "arti": "sedikit",
+  "jenis": "isim",
+  "akar": "ق-ل-ل"
+ },
+ {
+  "ar": "حَسَنٌ",
+  "arti": "baik",
+  "jenis": "isim",
+  "akar": "ح-س-ن"
+ },
+ {
+  "ar": "سَهْلٌ",
+  "arti": "mudah",
+  "jenis": "isim",
+  "akar": "س-ه-ل"
+ },
+ {
+  "ar": "صَعْبٌ",
+  "arti": "sulit",
+  "jenis": "isim",
+  "akar": "ص-ع-ب"
+ },
+ {
+  "ar": "نَظِيفٌ",
+  "arti": "bersih",
+  "jenis": "isim",
+  "akar": "ن-ظ-ف"
+ },
+ {
+  "ar": "سَرِيعٌ",
+  "arti": "cepat",
+  "jenis": "isim",
+  "akar": "س-ر-ع"
+ },
+ {
+  "ar": "بَعِيدٌ",
+  "arti": "jauh",
+  "jenis": "isim",
+  "akar": "ب-ع-د"
+ },
+ {
+  "ar": "قَرِيبٌ",
+  "arti": "dekat",
+  "jenis": "isim",
+  "akar": "ق-ر-ب"
+ },
+ {
+  "ar": "مُفِيدٌ",
+  "arti": "bermanfaat",
+  "jenis": "isim",
+  "akar": "ف-ي-د"
+ },
+ {
+  "ar": "مَشْغُولٌ",
+  "arti": "sibuk",
+  "jenis": "isim",
+  "akar": "ش-غ-ل"
+ },
+ {
+  "ar": "أَحْمَرُ",
+  "arti": "merah",
+  "jenis": "isim",
+  "akar": "ح-م-ر"
+ },
+ {
+  "ar": "أَخْضَرُ",
+  "arti": "hijau",
+  "jenis": "isim",
+  "akar": "خ-ض-ر"
+ },
+ {
+  "ar": "أَبْيَضُ",
+  "arti": "putih",
+  "jenis": "isim",
+  "akar": "ب-ي-ض"
+ },
+ {
+  "ar": "أَسْوَدُ",
+  "arti": "hitam",
+  "jenis": "isim",
+  "akar": "س-و-د"
+ },
+ {
+  "ar": "أَزْرَقُ",
+  "arti": "biru",
+  "jenis": "isim",
+  "akar": "ز-ر-ق"
+ },
+ {
+  "ar": "أَصْفَرُ",
+  "arti": "kuning",
+  "jenis": "isim",
+  "akar": "ص-ف-ر"
+ },
+ {
+  "ar": "وَاحِدٌ",
+  "arti": "satu",
+  "jenis": "isim",
+  "akar": "و-ح-د"
+ },
+ {
+  "ar": "اثْنَانِ",
+  "arti": "dua",
+  "jenis": "isim",
+  "akar": "ث-ن-ي"
+ },
+ {
+  "ar": "ثَلَاثَةٌ",
+  "arti": "tiga",
+  "jenis": "isim",
+  "akar": "ث-ل-ث"
+ },
+ {
+  "ar": "أَرْبَعَةٌ",
+  "arti": "empat",
+  "jenis": "isim",
+  "akar": "ر-ب-ع"
+ },
+ {
+  "ar": "خَمْسَةٌ",
+  "arti": "lima",
+  "jenis": "isim",
+  "akar": "خ-م-س"
+ },
+ {
+  "ar": "سِتَّةٌ",
+  "arti": "enam",
+  "jenis": "isim",
+  "akar": "س-د-س"
+ },
+ {
+  "ar": "سَبْعَةٌ",
+  "arti": "tujuh",
+  "jenis": "isim",
+  "akar": "س-ب-ع"
+ },
+ {
+  "ar": "ثَمَانِيَةٌ",
+  "arti": "delapan",
+  "jenis": "isim",
+  "akar": "ث-م-ن"
+ },
+ {
+  "ar": "تِسْعَةٌ",
+  "arti": "sembilan",
+  "jenis": "isim",
+  "akar": "ت-س-ع"
+ },
+ {
+  "ar": "عَشَرَةٌ",
+  "arti": "sepuluh",
+  "jenis": "isim",
+  "akar": "ع-ش-ر"
+ },
+ {
+  "ar": "أَنَا",
+  "arti": "saya",
+  "jenis": "isim"
+ },
+ {
+  "ar": "أَنْتَ",
+  "arti": "kamu (laki-laki)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "أَنْتِ",
+  "arti": "kamu (perempuan)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "هُوَ",
+  "arti": "dia (laki-laki)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "هِيَ",
+  "arti": "dia (perempuan)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "نَحْنُ",
+  "arti": "kami / kita",
+  "jenis": "isim"
+ },
+ {
+  "ar": "هَذَا",
+  "arti": "ini (laki-laki)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "هَذِهِ",
+  "arti": "ini (perempuan)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "ذَلِكَ",
+  "arti": "itu (laki-laki, jauh)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "الَّذِي",
+  "arti": "yang (laki-laki)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "مَنْ",
+  "arti": "siapa / barang siapa",
+  "jenis": "isim"
+ },
+ {
+  "ar": "مَا",
+  "arti": "apa",
+  "jenis": "isim"
+ },
+ {
+  "ar": "أَيْنَ",
+  "arti": "di mana",
+  "jenis": "isim"
+ },
+ {
+  "ar": "كَيْفَ",
+  "arti": "bagaimana",
+  "jenis": "isim"
+ },
+ {
+  "ar": "مَتَى",
+  "arti": "kapan",
+  "jenis": "isim"
+ },
+ {
+  "ar": "لِمَاذَا",
+  "arti": "mengapa",
+  "jenis": "isim"
+ },
+ {
+  "ar": "كَمْ",
+  "arti": "berapa",
+  "jenis": "isim"
+ },
+ {
+  "ar": "مِنْ",
+  "arti": "dari",
+  "jenis": "harf"
+ },
+ {
+  "ar": "إِلَى",
+  "arti": "ke / sampai",
+  "jenis": "harf"
+ },
+ {
+  "ar": "فِي",
+  "arti": "di dalam",
+  "jenis": "harf"
+ },
+ {
+  "ar": "عَلَى",
+  "arti": "di atas / atas",
+  "jenis": "harf"
+ },
+ {
+  "ar": "عَنْ",
+  "arti": "tentang / dari",
+  "jenis": "harf"
+ },
+ {
+  "ar": "مَعَ",
+  "arti": "bersama",
+  "jenis": "harf"
+ },
+ {
+  "ar": "بِ",
+  "arti": "dengan / di",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لِ",
+  "arti": "untuk / milik",
+  "jenis": "harf"
+ },
+ {
+  "ar": "وَ",
+  "arti": "dan",
+  "jenis": "harf"
+ },
+ {
+  "ar": "فَ",
+  "arti": "maka / lalu",
+  "jenis": "harf"
+ },
+ {
+  "ar": "ثُمَّ",
+  "arti": "kemudian",
+  "jenis": "harf"
+ },
+ {
+  "ar": "أَوْ",
+  "arti": "atau",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لَكِنْ",
+  "arti": "tetapi",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لَا",
+  "arti": "tidak / jangan",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لَمْ",
+  "arti": "tidak (lampau, + jazm)",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لَنْ",
+  "arti": "tidak akan",
+  "jenis": "harf"
+ },
+ {
+  "ar": "قَدْ",
+  "arti": "sungguh / telah",
+  "jenis": "harf"
+ },
+ {
+  "ar": "إِنَّ",
+  "arti": "sesungguhnya",
+  "jenis": "harf"
+ },
+ {
+  "ar": "أَنَّ",
+  "arti": "bahwa",
+  "jenis": "harf"
+ },
+ {
+  "ar": "إِذَا",
+  "arti": "apabila",
+  "jenis": "harf"
+ },
+ {
+  "ar": "هَلْ",
+  "arti": "apakah",
+  "jenis": "harf"
+ },
+ {
+  "ar": "نَعَمْ",
+  "arti": "ya",
+  "jenis": "harf"
+ },
+ {
+  "ar": "كَلَّا",
+  "arti": "sekali-kali tidak",
+  "jenis": "harf"
+ },
+ {
+  "ar": "ذَهَبَ",
+  "arti": "pergi",
+  "jenis": "fi'il",
+  "akar": "ذ-ه-ب"
+ },
+ {
+  "ar": "كَتَبَ",
+  "arti": "menulis",
+  "jenis": "fi'il",
+  "akar": "ك-ت-ب"
+ },
+ {
+  "ar": "قَرَأَ",
+  "arti": "membaca",
+  "jenis": "fi'il",
+  "akar": "ق-ر-أ"
+ },
+ {
+  "ar": "جَلَسَ",
+  "arti": "duduk",
+  "jenis": "fi'il",
+  "akar": "ج-ل-س"
+ },
+ {
+  "ar": "فَتَحَ",
+  "arti": "membuka",
+  "jenis": "fi'il",
+  "akar": "ف-ت-ح"
+ },
+ {
+  "ar": "دَخَلَ",
+  "arti": "masuk",
+  "jenis": "fi'il",
+  "akar": "د-خ-ل"
+ },
+ {
+  "ar": "خَرَجَ",
+  "arti": "keluar",
+  "jenis": "fi'il",
+  "akar": "خ-ر-ج"
+ },
+ {
+  "ar": "عَلِمَ",
+  "arti": "mengetahui",
+  "jenis": "fi'il",
+  "akar": "ع-ل-م"
+ },
+ {
+  "ar": "كَانَ",
+  "arti": "adalah / pernah ada (kana)",
+  "jenis": "fi'il",
+  "akar": "ك-و-ن"
+ },
+ {
+  "ar": "سَمِعَ",
+  "arti": "mendengar",
+  "jenis": "fi'il",
+  "akar": "س-م-ع"
+ },
+ {
+  "ar": "نَظَرَ",
+  "arti": "melihat / memandang",
+  "jenis": "fi'il",
+  "akar": "ن-ظ-ر"
+ },
+ {
+  "ar": "رَأَى",
+  "arti": "melihat",
+  "jenis": "fi'il",
+  "akar": "ر-أ-ي"
+ },
+ {
+  "ar": "قَالَ",
+  "arti": "berkata",
+  "jenis": "fi'il",
+  "akar": "ق-و-ل"
+ },
+ {
+  "ar": "أَكَلَ",
+  "arti": "makan",
+  "jenis": "fi'il",
+  "akar": "أ-ك-ل"
+ },
+ {
+  "ar": "شَرِبَ",
+  "arti": "minum",
+  "jenis": "fi'il",
+  "akar": "ش-ر-ب"
+ },
+ {
+  "ar": "نَامَ",
+  "arti": "tidur",
+  "jenis": "fi'il",
+  "akar": "ن-و-م"
+ },
+ {
+  "ar": "قَامَ",
+  "arti": "berdiri / bangun",
+  "jenis": "fi'il",
+  "akar": "ق-و-م"
+ },
+ {
+  "ar": "رَجَعَ",
+  "arti": "kembali",
+  "jenis": "fi'il",
+  "akar": "ر-ج-ع"
+ },
+ {
+  "ar": "جَاءَ",
+  "arti": "datang",
+  "jenis": "fi'il",
+  "akar": "ج-ي-ء"
+ },
+ {
+  "ar": "أَخَذَ",
+  "arti": "mengambil",
+  "jenis": "fi'il",
+  "akar": "أ-خ-ذ"
+ },
+ {
+  "ar": "أَعْطَى",
+  "arti": "memberi",
+  "jenis": "fi'il",
+  "akar": "ع-ط-و"
+ },
+ {
+  "ar": "فَهِمَ",
+  "arti": "memahami",
+  "jenis": "fi'il",
+  "akar": "ف-ه-م"
+ },
+ {
+  "ar": "حَفِظَ",
+  "arti": "menghafal / menjaga",
+  "jenis": "fi'il",
+  "akar": "ح-ف-ظ"
+ },
+ {
+  "ar": "دَرَسَ",
+  "arti": "belajar",
+  "jenis": "fi'il",
+  "akar": "د-ر-س"
+ },
+ {
+  "ar": "عَلَّمَ",
+  "arti": "mengajar",
+  "jenis": "fi'il",
+  "akar": "ع-ل-م"
+ },
+ {
+  "ar": "تَعَلَّمَ",
+  "arti": "mempelajari",
+  "jenis": "fi'il",
+  "akar": "ع-ل-م"
+ },
+ {
+  "ar": "سَأَلَ",
+  "arti": "bertanya",
+  "jenis": "fi'il",
+  "akar": "س-أ-ل"
+ },
+ {
+  "ar": "أَجَابَ",
+  "arti": "menjawab",
+  "jenis": "fi'il",
+  "akar": "ج-و-ب"
+ },
+ {
+  "ar": "فَعَلَ",
+  "arti": "melakukan",
+  "jenis": "fi'il",
+  "akar": "ف-ع-ل"
+ },
+ {
+  "ar": "عَمِلَ",
+  "arti": "bekerja / beramal",
+  "jenis": "fi'il",
+  "akar": "ع-م-ل"
+ },
+ {
+  "ar": "ذَكَرَ",
+  "arti": "menyebut / mengingat",
+  "jenis": "fi'il",
+  "akar": "ذ-ك-ر"
+ },
+ {
+  "ar": "سَجَدَ",
+  "arti": "sujud",
+  "jenis": "fi'il",
+  "akar": "س-ج-د"
+ },
+ {
+  "ar": "رَكَعَ",
+  "arti": "rukuk",
+  "jenis": "fi'il",
+  "akar": "ر-ك-ع"
+ },
+ {
+  "ar": "صَامَ",
+  "arti": "berpuasa",
+  "jenis": "fi'il",
+  "akar": "ص-و-م"
+ },
+ {
+  "ar": "صَلَّى",
+  "arti": "shalat",
+  "jenis": "fi'il",
+  "akar": "ص-ل-و"
+ },
+ {
+  "ar": "آمَنَ",
+  "arti": "beriman",
+  "jenis": "fi'il",
+  "akar": "أ-م-ن"
+ },
+ {
+  "ar": "حَمِدَ",
+  "arti": "memuji",
+  "jenis": "fi'il",
+  "akar": "ح-م-د"
+ },
+ {
+  "ar": "شَكَرَ",
+  "arti": "bersyukur",
+  "jenis": "fi'il",
+  "akar": "ش-ك-ر"
+ },
+ {
+  "ar": "خَلَقَ",
+  "arti": "menciptakan",
+  "jenis": "fi'il",
+  "akar": "خ-ل-ق"
+ },
+ {
+  "ar": "مَشَى",
+  "arti": "berjalan",
+  "jenis": "fi'il",
+  "akar": "م-ش-ي"
+ },
+ {
+  "ar": "رَكِبَ",
+  "arti": "menaiki / berkendara",
+  "jenis": "fi'il",
+  "akar": "ر-ك-ب"
+ },
+ {
+  "ar": "لَعِبَ",
+  "arti": "bermain",
+  "jenis": "fi'il",
+  "akar": "ل-ع-ب"
+ },
+ {
+  "ar": "ضَرَبَ",
+  "arti": "memukul / membuat (perumpamaan)",
+  "jenis": "fi'il",
+  "akar": "ض-ر-ب"
+ },
+ {
+  "ar": "نَصَرَ",
+  "arti": "menolong",
+  "jenis": "fi'il",
+  "akar": "ن-ص-ر"
+ },
+ {
+  "ar": "بَاعَ",
+  "arti": "menjual",
+  "jenis": "fi'il",
+  "akar": "ب-ي-ع"
+ },
+ {
+  "ar": "اشْتَرَى",
+  "arti": "membeli",
+  "jenis": "fi'il",
+  "akar": "ش-ر-ي"
+ },
+ {
+  "ar": "سَكَنَ",
+  "arti": "tinggal / menetap",
+  "jenis": "fi'il",
+  "akar": "س-ك-ن"
+ },
+ {
+  "ar": "وَجَدَ",
+  "arti": "mendapati",
+  "jenis": "fi'il",
+  "akar": "و-ج-د"
+ },
+ {
+  "ar": "أَحَبَّ",
+  "arti": "mencintai",
+  "jenis": "fi'il",
+  "akar": "ح-ب-ب"
+ },
+ {
+  "ar": "طَلَبَ",
+  "arti": "meminta / mencari",
+  "jenis": "fi'il",
+  "akar": "ط-ل-ب"
+ },
+ {
+  "ar": "أَسَدٌ",
+  "arti": "singa",
+  "jenis": "isim",
+  "akar": "أ-س-د"
+ },
+ {
+  "ar": "حِصَانٌ",
+  "arti": "kuda",
+  "jenis": "isim",
+  "akar": "ح-ص-ن"
+ },
+ {
+  "ar": "جَمَلٌ",
+  "arti": "unta",
+  "jenis": "isim",
+  "akar": "ج-م-ل"
+ },
+ {
+  "ar": "بَقَرَةٌ",
+  "arti": "sapi",
+  "jenis": "isim",
+  "akar": "ب-ق-ر"
+ },
+ {
+  "ar": "غَنَمٌ",
+  "arti": "kambing / domba",
+  "jenis": "isim",
+  "akar": "غ-ن-م"
+ },
+ {
+  "ar": "كَلْبٌ",
+  "arti": "anjing",
+  "jenis": "isim",
+  "akar": "ك-ل-ب"
+ },
+ {
+  "ar": "قِطَّةٌ",
+  "arti": "kucing",
+  "jenis": "isim",
+  "akar": "ق-ط-ط"
+ },
+ {
+  "ar": "طَيْرٌ",
+  "arti": "burung",
+  "jenis": "isim",
+  "akar": "ط-ي-ر"
+ },
+ {
+  "ar": "سَمَكَةٌ",
+  "arti": "ikan",
+  "jenis": "isim",
+  "akar": "س-م-ك"
+ },
+ {
+  "ar": "فِيلٌ",
+  "arti": "gajah",
+  "jenis": "isim",
+  "akar": "ف-ي-ل"
+ },
+ {
+  "ar": "دَجَاجَةٌ",
+  "arti": "ayam betina",
+  "jenis": "isim",
+  "akar": "د-ج-ج"
+ },
+ {
+  "ar": "حِمَارٌ",
+  "arti": "keledai",
+  "jenis": "isim",
+  "akar": "ح-م-ر"
+ },
+ {
+  "ar": "ذِئْبٌ",
+  "arti": "serigala",
+  "jenis": "isim",
+  "akar": "ذ-ء-ب"
+ },
+ {
+  "ar": "فَأْرٌ",
+  "arti": "tikus",
+  "jenis": "isim",
+  "akar": "ف-أ-ر"
+ },
+ {
+  "ar": "نَحْلَةٌ",
+  "arti": "lebah",
+  "jenis": "isim",
+  "akar": "ن-ح-ل"
+ },
+ {
+  "ar": "ثَوْبٌ",
+  "arti": "pakaian / baju",
+  "jenis": "isim",
+  "akar": "ث-و-ب"
+ },
+ {
+  "ar": "قَمِيصٌ",
+  "arti": "kemeja / gamis",
+  "jenis": "isim",
+  "akar": "ق-م-ص"
+ },
+ {
+  "ar": "حِذَاءٌ",
+  "arti": "sepatu",
+  "jenis": "isim",
+  "akar": "ح-ذ-و"
+ },
+ {
+  "ar": "عِمَامَةٌ",
+  "arti": "sorban",
+  "jenis": "isim",
+  "akar": "ع-م-م"
+ },
+ {
+  "ar": "خَاتَمٌ",
+  "arti": "cincin",
+  "jenis": "isim",
+  "akar": "خ-ت-م"
+ },
+ {
+  "ar": "أَرُزٌّ",
+  "arti": "nasi / beras",
+  "jenis": "isim",
+  "akar": "أ-ر-ز"
+ },
+ {
+  "ar": "لَحْمٌ",
+  "arti": "daging",
+  "jenis": "isim",
+  "akar": "ل-ح-م"
+ },
+ {
+  "ar": "فَاكِهَةٌ",
+  "arti": "buah-buahan",
+  "jenis": "isim",
+  "akar": "ف-ك-ه"
+ },
+ {
+  "ar": "تُفَّاحٌ",
+  "arti": "apel",
+  "jenis": "isim",
+  "akar": "ت-ف-ح"
+ },
+ {
+  "ar": "مَوْزٌ",
+  "arti": "pisang",
+  "jenis": "isim",
+  "akar": "م-و-ز"
+ },
+ {
+  "ar": "عَسَلٌ",
+  "arti": "madu",
+  "jenis": "isim",
+  "akar": "ع-س-ل"
+ },
+ {
+  "ar": "سُكَّرٌ",
+  "arti": "gula",
+  "jenis": "isim",
+  "akar": "س-ك-ر"
+ },
+ {
+  "ar": "مِلْحٌ",
+  "arti": "garam",
+  "jenis": "isim",
+  "akar": "م-ل-ح"
+ },
+ {
+  "ar": "قَهْوَةٌ",
+  "arti": "kopi",
+  "jenis": "isim",
+  "akar": "ق-ه-و"
+ },
+ {
+  "ar": "بَيْضٌ",
+  "arti": "telur",
+  "jenis": "isim",
+  "akar": "ب-ي-ض"
+ },
+ {
+  "ar": "زَيْتٌ",
+  "arti": "minyak",
+  "jenis": "isim",
+  "akar": "ز-ي-ت"
+ },
+ {
+  "ar": "عَصِيرٌ",
+  "arti": "jus",
+  "jenis": "isim",
+  "akar": "ع-ص-ر"
+ },
+ {
+  "ar": "فُطُورٌ",
+  "arti": "sarapan",
+  "jenis": "isim",
+  "akar": "ف-ط-ر"
+ },
+ {
+  "ar": "غَدَاءٌ",
+  "arti": "makan siang",
+  "jenis": "isim",
+  "akar": "غ-د-و"
+ },
+ {
+  "ar": "عَشَاءٌ",
+  "arti": "makan malam",
+  "jenis": "isim",
+  "akar": "ع-ش-و"
+ },
+ {
+  "ar": "غُرْفَةٌ",
+  "arti": "kamar",
+  "jenis": "isim",
+  "akar": "غ-ر-ف"
+ },
+ {
+  "ar": "مَطْبَخٌ",
+  "arti": "dapur",
+  "jenis": "isim",
+  "akar": "ط-ب-خ"
+ },
+ {
+  "ar": "حَمَّامٌ",
+  "arti": "kamar mandi",
+  "jenis": "isim",
+  "akar": "ح-م-م"
+ },
+ {
+  "ar": "سَرِيرٌ",
+  "arti": "tempat tidur",
+  "jenis": "isim",
+  "akar": "س-ر-ر"
+ },
+ {
+  "ar": "طَاوِلَةٌ",
+  "arti": "meja",
+  "jenis": "isim",
+  "akar": "ط-و-ل"
+ },
+ {
+  "ar": "مِفْتَاحٌ",
+  "arti": "kunci",
+  "jenis": "isim",
+  "akar": "ف-ت-ح"
+ },
+ {
+  "ar": "مِصْبَاحٌ",
+  "arti": "lampu",
+  "jenis": "isim",
+  "akar": "ص-ب-ح"
+ },
+ {
+  "ar": "سِكِّينٌ",
+  "arti": "pisau",
+  "jenis": "isim",
+  "akar": "س-ك-ن"
+ },
+ {
+  "ar": "كُوبٌ",
+  "arti": "gelas",
+  "jenis": "isim",
+  "akar": "ك-و-ب"
+ },
+ {
+  "ar": "صَحْنٌ",
+  "arti": "piring",
+  "jenis": "isim",
+  "akar": "ص-ح-ن"
+ },
+ {
+  "ar": "مِلْعَقَةٌ",
+  "arti": "sendok",
+  "jenis": "isim",
+  "akar": "ل-ع-ق"
+ },
+ {
+  "ar": "هَاتِفٌ",
+  "arti": "telepon",
+  "jenis": "isim",
+  "akar": "ه-ت-ف"
+ },
+ {
+  "ar": "حَاسُوبٌ",
+  "arti": "komputer",
+  "jenis": "isim",
+  "akar": "ح-س-ب"
+ },
+ {
+  "ar": "مِرْآةٌ",
+  "arti": "cermin",
+  "jenis": "isim",
+  "akar": "ر-أ-ي"
+ },
+ {
+  "ar": "مِظَلَّةٌ",
+  "arti": "payung",
+  "jenis": "isim",
+  "akar": "ظ-ل-ل"
+ },
+ {
+  "ar": "بِطَاقَةٌ",
+  "arti": "kartu",
+  "jenis": "isim",
+  "akar": "ب-ط-ق"
+ },
+ {
+  "ar": "رِسَالَةٌ",
+  "arti": "surat / pesan",
+  "jenis": "isim",
+  "akar": "ر-س-ل"
+ },
+ {
+  "ar": "صُورَةٌ",
+  "arti": "gambar / foto",
+  "jenis": "isim",
+  "akar": "ص-و-ر"
+ },
+ {
+  "ar": "خَرِيطَةٌ",
+  "arti": "peta",
+  "jenis": "isim",
+  "akar": "خ-ر-ط"
+ },
+ {
+  "ar": "مِسْطَرَةٌ",
+  "arti": "penggaris",
+  "jenis": "isim",
+  "akar": "س-ط-ر"
+ },
+ {
+  "ar": "دَفْتَرٌ",
+  "arti": "buku tulis",
+  "jenis": "isim"
+ },
+ {
+  "ar": "مِمْحَاةٌ",
+  "arti": "penghapus",
+  "jenis": "isim",
+  "akar": "م-ح-و"
+ },
+ {
+  "ar": "وَرَقَةٌ",
+  "arti": "kertas / lembar",
+  "jenis": "isim",
+  "akar": "و-ر-ق"
+ },
+ {
+  "ar": "حَدِيقَةٌ",
+  "arti": "taman / kebun",
+  "jenis": "isim",
+  "akar": "ح-د-ق"
+ },
+ {
+  "ar": "مَطَارٌ",
+  "arti": "bandara",
+  "jenis": "isim",
+  "akar": "ط-ي-ر"
+ },
+ {
+  "ar": "مَحَطَّةٌ",
+  "arti": "stasiun",
+  "jenis": "isim",
+  "akar": "ح-ط-ط"
+ },
+ {
+  "ar": "مَطْعَمٌ",
+  "arti": "restoran",
+  "jenis": "isim",
+  "akar": "ط-ع-م"
+ },
+ {
+  "ar": "جَامِعَةٌ",
+  "arti": "universitas",
+  "jenis": "isim",
+  "akar": "ج-م-ع"
+ },
+ {
+  "ar": "مَصْنَعٌ",
+  "arti": "pabrik",
+  "jenis": "isim",
+  "akar": "ص-ن-ع"
+ },
+ {
+  "ar": "مَزْرَعَةٌ",
+  "arti": "ladang / peternakan",
+  "jenis": "isim",
+  "akar": "ز-ر-ع"
+ },
+ {
+  "ar": "مَعْهَدٌ",
+  "arti": "institut / pesantren",
+  "jenis": "isim",
+  "akar": "ع-ه-د"
+ },
+ {
+  "ar": "مِحْرَابٌ",
+  "arti": "mihrab",
+  "jenis": "isim",
+  "akar": "ح-ر-ب"
+ },
+ {
+  "ar": "مِنْبَرٌ",
+  "arti": "mimbar",
+  "jenis": "isim",
+  "akar": "ن-ب-ر"
+ },
+ {
+  "ar": "كَعْبَةٌ",
+  "arti": "Ka'bah",
+  "jenis": "isim",
+  "akar": "ك-ع-ب"
+ },
+ {
+  "ar": "وُضُوءٌ",
+  "arti": "wudhu",
+  "jenis": "isim",
+  "akar": "و-ض-أ"
+ },
+ {
+  "ar": "طَهَارَةٌ",
+  "arti": "bersuci",
+  "jenis": "isim",
+  "akar": "ط-ه-ر"
+ },
+ {
+  "ar": "تَوْبَةٌ",
+  "arti": "taubat",
+  "jenis": "isim",
+  "akar": "ت-و-ب"
+ },
+ {
+  "ar": "صَدَقَةٌ",
+  "arti": "sedekah",
+  "jenis": "isim",
+  "akar": "ص-د-ق"
+ },
+ {
+  "ar": "إِسْلَامٌ",
+  "arti": "Islam",
+  "jenis": "isim",
+  "akar": "س-ل-م"
+ },
+ {
+  "ar": "إِحْسَانٌ",
+  "arti": "ihsan / berbuat baik",
+  "jenis": "isim",
+  "akar": "ح-س-ن"
+ },
+ {
+  "ar": "تَقْوَى",
+  "arti": "takwa",
+  "jenis": "isim",
+  "akar": "و-ق-ي"
+ },
+ {
+  "ar": "صَبْرٌ",
+  "arti": "sabar",
+  "jenis": "isim",
+  "akar": "ص-ب-ر"
+ },
+ {
+  "ar": "شُكْرٌ",
+  "arti": "syukur",
+  "jenis": "isim",
+  "akar": "ش-ك-ر"
+ },
+ {
+  "ar": "رَحْمَةٌ",
+  "arti": "rahmat / kasih sayang",
+  "jenis": "isim",
+  "akar": "ر-ح-م"
+ },
+ {
+  "ar": "مَغْفِرَةٌ",
+  "arti": "ampunan",
+  "jenis": "isim",
+  "akar": "غ-ف-ر"
+ },
+ {
+  "ar": "ذَنْبٌ",
+  "arti": "dosa",
+  "jenis": "isim",
+  "akar": "ذ-ن-ب"
+ },
+ {
+  "ar": "حَلَالٌ",
+  "arti": "halal",
+  "jenis": "isim",
+  "akar": "ح-ل-ل"
+ },
+ {
+  "ar": "حَرَامٌ",
+  "arti": "haram",
+  "jenis": "isim",
+  "akar": "ح-ر-م"
+ },
+ {
+  "ar": "سُنَّةٌ",
+  "arti": "sunnah",
+  "jenis": "isim",
+  "akar": "س-ن-ن"
+ },
+ {
+  "ar": "فَرْضٌ",
+  "arti": "fardhu / wajib",
+  "jenis": "isim",
+  "akar": "ف-ر-ض"
+ },
+ {
+  "ar": "حَدِيثٌ",
+  "arti": "hadis / perkataan",
+  "jenis": "isim",
+  "akar": "ح-د-ث"
+ },
+ {
+  "ar": "تَفْسِيرٌ",
+  "arti": "tafsir",
+  "jenis": "isim",
+  "akar": "ف-س-ر"
+ },
+ {
+  "ar": "فِقْهٌ",
+  "arti": "fikih / pemahaman",
+  "jenis": "isim",
+  "akar": "ف-ق-ه"
+ },
+ {
+  "ar": "عَقِيدَةٌ",
+  "arti": "akidah",
+  "jenis": "isim",
+  "akar": "ع-ق-د"
+ },
+ {
+  "ar": "أَخْلَاقٌ",
+  "arti": "akhlak",
+  "jenis": "isim",
+  "akar": "خ-ل-ق"
+ },
+ {
+  "ar": "أَدَبٌ",
+  "arti": "adab / sastra",
+  "jenis": "isim",
+  "akar": "أ-د-ب"
+ },
+ {
+  "ar": "مَلَكٌ",
+  "arti": "malaikat",
+  "jenis": "isim",
+  "akar": "م-ل-ك"
+ },
+ {
+  "ar": "شَيْطَانٌ",
+  "arti": "setan",
+  "jenis": "isim",
+  "akar": "ش-ط-ن"
+ },
+ {
+  "ar": "آخِرَةٌ",
+  "arti": "akhirat",
+  "jenis": "isim",
+  "akar": "أ-خ-ر"
+ },
+ {
+  "ar": "دُنْيَا",
+  "arti": "dunia",
+  "jenis": "isim",
+  "akar": "د-ن-و"
+ },
+ {
+  "ar": "مَوْتٌ",
+  "arti": "kematian",
+  "jenis": "isim",
+  "akar": "م-و-ت"
+ },
+ {
+  "ar": "حَيَاةٌ",
+  "arti": "kehidupan",
+  "jenis": "isim",
+  "akar": "ح-ي-ي"
+ },
+ {
+  "ar": "قِيَامَةٌ",
+  "arti": "hari kiamat / berdiri",
+  "jenis": "isim",
+  "akar": "ق-و-م"
+ },
+ {
+  "ar": "إِمَامٌ",
+  "arti": "imam / pemimpin",
+  "jenis": "isim",
+  "akar": "أ-م-م"
+ },
+ {
+  "ar": "مُؤْمِنٌ",
+  "arti": "orang beriman",
+  "jenis": "isim",
+  "akar": "أ-م-ن"
+ },
+ {
+  "ar": "كَافِرٌ",
+  "arti": "orang kafir",
+  "jenis": "isim",
+  "akar": "ك-ف-ر"
+ },
+ {
+  "ar": "عِبَادَةٌ",
+  "arti": "ibadah",
+  "jenis": "isim",
+  "akar": "ع-ب-د"
+ },
+ {
+  "ar": "عَبْدٌ",
+  "arti": "hamba",
+  "jenis": "isim",
+  "akar": "ع-ب-د"
+ },
+ {
+  "ar": "اللَّهُ",
+  "arti": "Allah",
+  "jenis": "isim"
+ },
+ {
+  "ar": "مُحَمَّدٌ",
+  "arti": "Muhammad",
+  "jenis": "isim",
+  "akar": "ح-م-د"
+ },
+ {
+  "ar": "قِبْلَةٌ",
+  "arti": "kiblat",
+  "jenis": "isim",
+  "akar": "ق-ب-ل"
+ },
+ {
+  "ar": "أَذَانٌ",
+  "arti": "azan",
+  "jenis": "isim",
+  "akar": "أ-ذ-ن"
+ },
+ {
+  "ar": "إِقَامَةٌ",
+  "arti": "iqamah / menetap",
+  "jenis": "isim",
+  "akar": "ق-و-م"
+ },
+ {
+  "ar": "خُطْبَةٌ",
+  "arti": "khotbah",
+  "jenis": "isim",
+  "akar": "خ-ط-ب"
+ },
+ {
+  "ar": "جُمُعَةٌ",
+  "arti": "Jumat / pekan",
+  "jenis": "isim",
+  "akar": "ج-م-ع"
+ },
+ {
+  "ar": "رَمَضَانُ",
+  "arti": "Ramadhan",
+  "jenis": "isim",
+  "akar": "ر-م-ض"
+ },
+ {
+  "ar": "عِيدٌ",
+  "arti": "hari raya",
+  "jenis": "isim",
+  "akar": "ع-و-د"
+ },
+ {
+  "ar": "سَلَامٌ",
+  "arti": "damai / salam",
+  "jenis": "isim",
+  "akar": "س-ل-م"
+ },
+ {
+  "ar": "بَرَكَةٌ",
+  "arti": "berkah",
+  "jenis": "isim",
+  "akar": "ب-ر-ك"
+ },
+ {
+  "ar": "خَيْرٌ",
+  "arti": "kebaikan",
+  "jenis": "isim",
+  "akar": "خ-ي-ر"
+ },
+ {
+  "ar": "شَرٌّ",
+  "arti": "keburukan",
+  "jenis": "isim",
+  "akar": "ش-ر-ر"
+ },
+ {
+  "ar": "حَقٌّ",
+  "arti": "kebenaran / hak",
+  "jenis": "isim",
+  "akar": "ح-ق-ق"
+ },
+ {
+  "ar": "بَاطِلٌ",
+  "arti": "batil / sia-sia",
+  "jenis": "isim",
+  "akar": "ب-ط-ل"
+ },
+ {
+  "ar": "عَدْلٌ",
+  "arti": "keadilan",
+  "jenis": "isim",
+  "akar": "ع-د-ل"
+ },
+ {
+  "ar": "ظُلْمٌ",
+  "arti": "kezaliman",
+  "jenis": "isim",
+  "akar": "ظ-ل-م"
+ },
+ {
+  "ar": "تِلَاوَةٌ",
+  "arti": "tilawah / bacaan",
+  "jenis": "isim",
+  "akar": "ت-ل-و"
+ },
+ {
+  "ar": "تَجْوِيدٌ",
+  "arti": "tajwid",
+  "jenis": "isim",
+  "akar": "ج-و-د"
+ },
+ {
+  "ar": "حَرْفٌ",
+  "arti": "huruf",
+  "jenis": "isim",
+  "akar": "ح-ر-ف"
+ },
+ {
+  "ar": "حَرَكَةٌ",
+  "arti": "harakat / gerakan",
+  "jenis": "isim",
+  "akar": "ح-ر-ك"
+ },
+ {
+  "ar": "فَتْحَةٌ",
+  "arti": "fathah",
+  "jenis": "isim",
+  "akar": "ف-ت-ح"
+ },
+ {
+  "ar": "ضَمَّةٌ",
+  "arti": "dhammah",
+  "jenis": "isim",
+  "akar": "ض-م-م"
+ },
+ {
+  "ar": "كَسْرَةٌ",
+  "arti": "kasrah",
+  "jenis": "isim",
+  "akar": "ك-س-ر"
+ },
+ {
+  "ar": "سُكُونٌ",
+  "arti": "sukun",
+  "jenis": "isim",
+  "akar": "س-ك-ن"
+ },
+ {
+  "ar": "تَنْوِينٌ",
+  "arti": "tanwin",
+  "jenis": "isim",
+  "akar": "ن-و-ن"
+ },
+ {
+  "ar": "مَدٌّ",
+  "arti": "mad / panjang",
+  "jenis": "isim",
+  "akar": "م-د-د"
+ },
+ {
+  "ar": "وَقْفٌ",
+  "arti": "waqaf / berhenti",
+  "jenis": "isim",
+  "akar": "و-ق-ف"
+ },
+ {
+  "ar": "شَدَّةٌ",
+  "arti": "syaddah / tasydid",
+  "jenis": "isim",
+  "akar": "ش-د-د"
+ },
+ {
+  "ar": "مَخْرَجٌ",
+  "arti": "makhraj / tempat keluar",
+  "jenis": "isim",
+  "akar": "خ-ر-ج"
+ },
+ {
+  "ar": "صِفَةٌ",
+  "arti": "sifat",
+  "jenis": "isim",
+  "akar": "و-ص-ف"
+ },
+ {
+  "ar": "إِعْرَابٌ",
+  "arti": "i'rab",
+  "jenis": "isim",
+  "akar": "ع-ر-ب"
+ },
+ {
+  "ar": "فَاعِلٌ",
+  "arti": "pelaku (fa'il)",
+  "jenis": "isim",
+  "akar": "ف-ع-ل"
+ },
+ {
+  "ar": "مَفْعُولٌ",
+  "arti": "objek (maf'ul)",
+  "jenis": "isim",
+  "akar": "ف-ع-ل"
+ },
+ {
+  "ar": "مُبْتَدَأٌ",
+  "arti": "mubtada'",
+  "jenis": "isim",
+  "akar": "ب-د-أ"
+ },
+ {
+  "ar": "خَبَرٌ",
+  "arti": "khabar / berita",
+  "jenis": "isim",
+  "akar": "خ-ب-ر"
+ },
+ {
+  "ar": "مَرْفُوعٌ",
+  "arti": "marfu' (rafa')",
+  "jenis": "isim",
+  "akar": "ر-ف-ع"
+ },
+ {
+  "ar": "مَنْصُوبٌ",
+  "arti": "manshub",
+  "jenis": "isim",
+  "akar": "ن-ص-ب"
+ },
+ {
+  "ar": "مَجْرُورٌ",
+  "arti": "majrur",
+  "jenis": "isim",
+  "akar": "ج-ر-ر"
+ },
+ {
+  "ar": "مَجْزُومٌ",
+  "arti": "majzum",
+  "jenis": "isim",
+  "akar": "ج-ز-م"
+ },
+ {
+  "ar": "ضَمِيرٌ",
+  "arti": "dhamir / kata ganti",
+  "jenis": "isim",
+  "akar": "ض-م-ر"
+ },
+ {
+  "ar": "فِعْلٌ",
+  "arti": "kata kerja (fi'il)",
+  "jenis": "isim",
+  "akar": "ف-ع-ل"
+ },
+ {
+  "ar": "اسْمٌ",
+  "arti": "kata benda (isim) / nama",
+  "jenis": "isim",
+  "akar": "س-م-و"
+ },
+ {
+  "ar": "مُذَكَّرٌ",
+  "arti": "maskulin",
+  "jenis": "isim",
+  "akar": "ذ-ك-ر"
+ },
+ {
+  "ar": "مُؤَنَّثٌ",
+  "arti": "feminin",
+  "jenis": "isim",
+  "akar": "أ-ن-ث"
+ },
+ {
+  "ar": "مُفْرَدٌ",
+  "arti": "tunggal",
+  "jenis": "isim",
+  "akar": "ف-ر-د"
+ },
+ {
+  "ar": "مُثَنَّى",
+  "arti": "dua (mutsanna)",
+  "jenis": "isim",
+  "akar": "ث-ن-ي"
+ },
+ {
+  "ar": "جَمْعٌ",
+  "arti": "jamak",
+  "jenis": "isim",
+  "akar": "ج-م-ع"
+ },
+ {
+  "ar": "مَاضٍ",
+  "arti": "lampau (madhi)",
+  "jenis": "isim",
+  "akar": "م-ض-ي"
+ },
+ {
+  "ar": "مُضَارِعٌ",
+  "arti": "kini/akan (mudhari')",
+  "jenis": "isim",
+  "akar": "ض-ر-ع"
+ },
+ {
+  "ar": "أَمْرٌ",
+  "arti": "perintah / urusan",
+  "jenis": "isim",
+  "akar": "أ-م-ر"
+ },
+ {
+  "ar": "نَهْيٌ",
+  "arti": "larangan",
+  "jenis": "isim",
+  "akar": "ن-ه-ي"
+ },
+ {
+  "ar": "مَصْدَرٌ",
+  "arti": "mashdar / kata dasar",
+  "jenis": "isim",
+  "akar": "ص-د-ر"
+ },
+ {
+  "ar": "غَنِيٌّ",
+  "arti": "kaya",
+  "jenis": "isim",
+  "akar": "غ-ن-ي"
+ },
+ {
+  "ar": "فَقِيرٌ",
+  "arti": "miskin",
+  "jenis": "isim",
+  "akar": "ف-ق-ر"
+ },
+ {
+  "ar": "سَعِيدٌ",
+  "arti": "bahagia",
+  "jenis": "isim",
+  "akar": "س-ع-د"
+ },
+ {
+  "ar": "حَزِينٌ",
+  "arti": "sedih",
+  "jenis": "isim",
+  "akar": "ح-ز-ن"
+ },
+ {
+  "ar": "مُتْعَبٌ",
+  "arti": "lelah",
+  "jenis": "isim",
+  "akar": "ت-ع-ب"
+ },
+ {
+  "ar": "مَرِيضٌ",
+  "arti": "sakit",
+  "jenis": "isim",
+  "akar": "م-ر-ض"
+ },
+ {
+  "ar": "صَحِيحٌ",
+  "arti": "sehat / benar",
+  "jenis": "isim",
+  "akar": "ص-ح-ح"
+ },
+ {
+  "ar": "قَوِيٌّ",
+  "arti": "kuat",
+  "jenis": "isim",
+  "akar": "ق-و-ي"
+ },
+ {
+  "ar": "ضَعِيفٌ",
+  "arti": "lemah",
+  "jenis": "isim",
+  "akar": "ض-ع-ف"
+ },
+ {
+  "ar": "ذَكِيٌّ",
+  "arti": "cerdas",
+  "jenis": "isim",
+  "akar": "ذ-ك-و"
+ },
+ {
+  "ar": "كَسْلَانُ",
+  "arti": "malas",
+  "jenis": "isim",
+  "akar": "ك-س-ل"
+ },
+ {
+  "ar": "نَشِيطٌ",
+  "arti": "rajin / giat",
+  "jenis": "isim",
+  "akar": "ن-ش-ط"
+ },
+ {
+  "ar": "مُجْتَهِدٌ",
+  "arti": "bersungguh-sungguh",
+  "jenis": "isim",
+  "akar": "ج-ه-د"
+ },
+ {
+  "ar": "صَادِقٌ",
+  "arti": "jujur",
+  "jenis": "isim",
+  "akar": "ص-د-ق"
+ },
+ {
+  "ar": "كَاذِبٌ",
+  "arti": "pendusta",
+  "jenis": "isim",
+  "akar": "ك-ذ-ب"
+ },
+ {
+  "ar": "كَرِيمٌ",
+  "arti": "dermawan / mulia",
+  "jenis": "isim",
+  "akar": "ك-ر-م"
+ },
+ {
+  "ar": "شُجَاعٌ",
+  "arti": "pemberani",
+  "jenis": "isim",
+  "akar": "ش-ج-ع"
+ },
+ {
+  "ar": "عَالِمٌ",
+  "arti": "orang berilmu",
+  "jenis": "isim",
+  "akar": "ع-ل-م"
+ },
+ {
+  "ar": "جَاهِلٌ",
+  "arti": "orang bodoh",
+  "jenis": "isim",
+  "akar": "ج-ه-ل"
+ },
+ {
+  "ar": "حَارٌّ",
+  "arti": "panas",
+  "jenis": "isim",
+  "akar": "ح-ر-ر"
+ },
+ {
+  "ar": "بَارِدٌ",
+  "arti": "dingin",
+  "jenis": "isim",
+  "akar": "ب-ر-د"
+ },
+ {
+  "ar": "ثَقِيلٌ",
+  "arti": "berat",
+  "jenis": "isim",
+  "akar": "ث-ق-ل"
+ },
+ {
+  "ar": "خَفِيفٌ",
+  "arti": "ringan",
+  "jenis": "isim",
+  "akar": "خ-ف-ف"
+ },
+ {
+  "ar": "وَاسِعٌ",
+  "arti": "luas",
+  "jenis": "isim",
+  "akar": "و-س-ع"
+ },
+ {
+  "ar": "ضَيِّقٌ",
+  "arti": "sempit",
+  "jenis": "isim",
+  "akar": "ض-ي-ق"
+ },
+ {
+  "ar": "مَفْتُوحٌ",
+  "arti": "terbuka",
+  "jenis": "isim",
+  "akar": "ف-ت-ح"
+ },
+ {
+  "ar": "مُغْلَقٌ",
+  "arti": "tertutup",
+  "jenis": "isim",
+  "akar": "غ-ل-ق"
+ },
+ {
+  "ar": "مَمْلُوءٌ",
+  "arti": "penuh",
+  "jenis": "isim",
+  "akar": "م-ل-أ"
+ },
+ {
+  "ar": "فَارِغٌ",
+  "arti": "kosong",
+  "jenis": "isim",
+  "akar": "ف-ر-غ"
+ },
+ {
+  "ar": "غَالٍ",
+  "arti": "mahal",
+  "jenis": "isim",
+  "akar": "غ-ل-و"
+ },
+ {
+  "ar": "رَخِيصٌ",
+  "arti": "murah",
+  "jenis": "isim",
+  "akar": "ر-خ-ص"
+ },
+ {
+  "ar": "لَذِيذٌ",
+  "arti": "lezat",
+  "jenis": "isim",
+  "akar": "ل-ذ-ذ"
+ },
+ {
+  "ar": "حُلْوٌ",
+  "arti": "manis",
+  "jenis": "isim",
+  "akar": "ح-ل-و"
+ },
+ {
+  "ar": "مُرٌّ",
+  "arti": "pahit",
+  "jenis": "isim",
+  "akar": "م-ر-ر"
+ },
+ {
+  "ar": "أَوَّلُ",
+  "arti": "pertama",
+  "jenis": "isim",
+  "akar": "أ-و-ل"
+ },
+ {
+  "ar": "آخِرُ",
+  "arti": "terakhir",
+  "jenis": "isim",
+  "akar": "أ-خ-ر"
+ },
+ {
+  "ar": "خَافَ",
+  "arti": "takut",
+  "jenis": "fi'il",
+  "akar": "خ-و-ف"
+ },
+ {
+  "ar": "فَرِحَ",
+  "arti": "bergembira",
+  "jenis": "fi'il",
+  "akar": "ف-ر-ح"
+ },
+ {
+  "ar": "حَزِنَ",
+  "arti": "bersedih",
+  "jenis": "fi'il",
+  "akar": "ح-ز-ن"
+ },
+ {
+  "ar": "ضَحِكَ",
+  "arti": "tertawa",
+  "jenis": "fi'il",
+  "akar": "ض-ح-ك"
+ },
+ {
+  "ar": "بَكَى",
+  "arti": "menangis",
+  "jenis": "fi'il",
+  "akar": "ب-ك-ي"
+ },
+ {
+  "ar": "سَافَرَ",
+  "arti": "bepergian",
+  "jenis": "fi'il",
+  "akar": "س-ف-ر"
+ },
+ {
+  "ar": "وَصَلَ",
+  "arti": "tiba / sampai",
+  "jenis": "fi'il",
+  "akar": "و-ص-ل"
+ },
+ {
+  "ar": "نَزَلَ",
+  "arti": "turun",
+  "jenis": "fi'il",
+  "akar": "ن-ز-ل"
+ },
+ {
+  "ar": "صَعِدَ",
+  "arti": "naik",
+  "jenis": "fi'il",
+  "akar": "ص-ع-د"
+ },
+ {
+  "ar": "وَقَفَ",
+  "arti": "berdiri / berhenti",
+  "jenis": "fi'il",
+  "akar": "و-ق-ف"
+ },
+ {
+  "ar": "جَرَى",
+  "arti": "berlari / mengalir",
+  "jenis": "fi'il",
+  "akar": "ج-ر-ي"
+ },
+ {
+  "ar": "سَبَحَ",
+  "arti": "berenang",
+  "jenis": "fi'il",
+  "akar": "س-ب-ح"
+ },
+ {
+  "ar": "طَارَ",
+  "arti": "terbang",
+  "jenis": "fi'il",
+  "akar": "ط-ي-ر"
+ },
+ {
+  "ar": "كَسَرَ",
+  "arti": "memecahkan",
+  "jenis": "fi'il",
+  "akar": "ك-س-ر"
+ },
+ {
+  "ar": "غَسَلَ",
+  "arti": "mencuci",
+  "jenis": "fi'il",
+  "akar": "غ-س-ل"
+ },
+ {
+  "ar": "لَبِسَ",
+  "arti": "memakai (pakaian)",
+  "jenis": "fi'il",
+  "akar": "ل-ب-س"
+ },
+ {
+  "ar": "خَلَعَ",
+  "arti": "melepas",
+  "jenis": "fi'il",
+  "akar": "خ-ل-ع"
+ },
+ {
+  "ar": "أَغْلَقَ",
+  "arti": "menutup",
+  "jenis": "fi'il",
+  "akar": "غ-ل-ق"
+ },
+ {
+  "ar": "سَاعَدَ",
+  "arti": "membantu",
+  "jenis": "fi'il",
+  "akar": "س-ع-د"
+ },
+ {
+  "ar": "زَارَ",
+  "arti": "mengunjungi",
+  "jenis": "fi'il",
+  "akar": "ز-و-ر"
+ },
+ {
+  "ar": "اسْتَمَعَ",
+  "arti": "mendengarkan",
+  "jenis": "fi'il",
+  "akar": "س-م-ع"
+ },
+ {
+  "ar": "تَكَلَّمَ",
+  "arti": "berbicara",
+  "jenis": "fi'il",
+  "akar": "ك-ل-م"
+ },
+ {
+  "ar": "سَكَتَ",
+  "arti": "diam",
+  "jenis": "fi'il",
+  "akar": "س-ك-ت"
+ },
+ {
+  "ar": "دَعَا",
+  "arti": "berdoa / memanggil",
+  "jenis": "fi'il",
+  "akar": "د-ع-و"
+ },
+ {
+  "ar": "وَضَعَ",
+  "arti": "meletakkan",
+  "jenis": "fi'il",
+  "akar": "و-ض-ع"
+ },
+ {
+  "ar": "حَمَلَ",
+  "arti": "membawa",
+  "jenis": "fi'il",
+  "akar": "ح-م-ل"
+ },
+ {
+  "ar": "أَرْسَلَ",
+  "arti": "mengirim",
+  "jenis": "fi'il",
+  "akar": "ر-س-ل"
+ },
+ {
+  "ar": "اسْتَيْقَظَ",
+  "arti": "terbangun",
+  "jenis": "fi'il",
+  "akar": "ي-ق-ظ"
+ },
+ {
+  "ar": "تَوَضَّأَ",
+  "arti": "berwudhu",
+  "jenis": "fi'il",
+  "akar": "و-ض-أ"
+ },
+ {
+  "ar": "اغْتَسَلَ",
+  "arti": "mandi (besar)",
+  "jenis": "fi'il",
+  "akar": "غ-س-ل"
+ },
+ {
+  "ar": "أَحْسَنَ",
+  "arti": "berbuat baik",
+  "jenis": "fi'il",
+  "akar": "ح-س-ن"
+ },
+ {
+  "ar": "غَفَرَ",
+  "arti": "mengampuni",
+  "jenis": "fi'il",
+  "akar": "غ-ف-ر"
+ },
+ {
+  "ar": "رَحِمَ",
+  "arti": "menyayangi",
+  "jenis": "fi'il",
+  "akar": "ر-ح-م"
+ },
+ {
+  "ar": "تَابَ",
+  "arti": "bertaubat",
+  "jenis": "fi'il",
+  "akar": "ت-و-ب"
+ },
+ {
+  "ar": "هَدَى",
+  "arti": "memberi petunjuk",
+  "jenis": "fi'il",
+  "akar": "ه-د-ي"
+ },
+ {
+  "ar": "ظَلَمَ",
+  "arti": "menzalimi",
+  "jenis": "fi'il",
+  "akar": "ظ-ل-م"
+ },
+ {
+  "ar": "كَفَرَ",
+  "arti": "mengingkari / kafir",
+  "jenis": "fi'il",
+  "akar": "ك-ف-ر"
+ },
+ {
+  "ar": "سَمَّى",
+  "arti": "menamai",
+  "jenis": "fi'il",
+  "akar": "س-م-و"
+ },
+ {
+  "ar": "أَرَادَ",
+  "arti": "menghendaki",
+  "jenis": "fi'il",
+  "akar": "ر-و-د"
+ },
+ {
+  "ar": "اسْتَطَاعَ",
+  "arti": "mampu",
+  "jenis": "fi'il",
+  "akar": "ط-و-ع"
+ },
+ {
+  "ar": "ظَنَّ",
+  "arti": "menyangka",
+  "jenis": "fi'il",
+  "akar": "ظ-ن-ن"
+ },
+ {
+  "ar": "بَدَأَ",
+  "arti": "memulai",
+  "jenis": "fi'il",
+  "akar": "ب-د-أ"
+ },
+ {
+  "ar": "انْتَهَى",
+  "arti": "selesai",
+  "jenis": "fi'il",
+  "akar": "ن-ه-ي"
+ },
+ {
+  "ar": "أَصْبَحَ",
+  "arti": "menjadi / berpagi hari",
+  "jenis": "fi'il",
+  "akar": "ص-ب-ح"
+ },
+ {
+  "ar": "صَارَ",
+  "arti": "menjadi",
+  "jenis": "fi'il",
+  "akar": "ص-ي-ر"
+ },
+ {
+  "ar": "لَيْسَ",
+  "arti": "bukanlah / tidak",
+  "jenis": "fi'il",
+  "akar": "ل-ي-س"
+ },
+ {
+  "ar": "جَعَلَ",
+  "arti": "menjadikan",
+  "jenis": "fi'il",
+  "akar": "ج-ع-ل"
+ },
+ {
+  "ar": "وَعَدَ",
+  "arti": "berjanji",
+  "jenis": "fi'il",
+  "akar": "و-ع-د"
+ },
+ {
+  "ar": "نَسِيَ",
+  "arti": "lupa",
+  "jenis": "fi'il",
+  "akar": "ن-س-ي"
+ },
+ {
+  "ar": "تَذَكَّرَ",
+  "arti": "mengingat",
+  "jenis": "fi'il",
+  "akar": "ذ-ك-ر"
+ },
+ {
+  "ar": "اجْتَمَعَ",
+  "arti": "berkumpul",
+  "jenis": "fi'il",
+  "akar": "ج-م-ع"
+ },
+ {
+  "ar": "انْتَظَرَ",
+  "arti": "menunggu",
+  "jenis": "fi'il",
+  "akar": "ن-ظ-ر"
+ },
+ {
+  "ar": "بَحَثَ",
+  "arti": "mencari / meneliti",
+  "jenis": "fi'il",
+  "akar": "ب-ح-ث"
+ },
+ {
+  "ar": "هُنَا",
+  "arti": "di sini",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "هُنَاكَ",
+  "arti": "di sana",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "الْآنَ",
+  "arti": "sekarang",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "أَمْسِ",
+  "arti": "kemarin",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "غَدًا",
+  "arti": "besok",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "الْيَوْمَ",
+  "arti": "hari ini",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "دَائِمًا",
+  "arti": "selalu",
+  "jenis": "lainnya",
+  "akar": "د-و-م"
+ },
+ {
+  "ar": "أَبَدًا",
+  "arti": "selamanya",
+  "jenis": "lainnya",
+  "akar": "أ-ب-د"
+ },
+ {
+  "ar": "جِدًّا",
+  "arti": "sangat",
+  "jenis": "lainnya",
+  "akar": "ج-د-د"
+ },
+ {
+  "ar": "أَيْضًا",
+  "arti": "juga",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "فَقَطْ",
+  "arti": "saja",
+  "jenis": "lainnya"
+ },
+ {
+  "ar": "كُلٌّ",
+  "arti": "setiap / semua",
+  "jenis": "isim",
+  "akar": "ك-ل-ل"
+ },
+ {
+  "ar": "بَعْضٌ",
+  "arti": "sebagian",
+  "jenis": "isim",
+  "akar": "ب-ع-ض"
+ },
+ {
+  "ar": "غَيْرُ",
+  "arti": "selain / bukan",
+  "jenis": "isim",
+  "akar": "غ-ي-ر"
+ },
+ {
+  "ar": "بَيْنَ",
+  "arti": "di antara",
+  "jenis": "harf"
+ },
+ {
+  "ar": "تَحْتَ",
+  "arti": "di bawah",
+  "jenis": "harf"
+ },
+ {
+  "ar": "فَوْقَ",
+  "arti": "di atas",
+  "jenis": "harf"
+ },
+ {
+  "ar": "أَمَامَ",
+  "arti": "di depan",
+  "jenis": "harf"
+ },
+ {
+  "ar": "خَلْفَ",
+  "arti": "di belakang",
+  "jenis": "harf"
+ },
+ {
+  "ar": "عِنْدَ",
+  "arti": "di sisi / pada",
+  "jenis": "harf"
+ },
+ {
+  "ar": "قَبْلَ",
+  "arti": "sebelum",
+  "jenis": "harf"
+ },
+ {
+  "ar": "بَعْدَ",
+  "arti": "sesudah",
+  "jenis": "harf"
+ },
+ {
+  "ar": "حَتَّى",
+  "arti": "sampai / hingga",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لِأَنَّ",
+  "arti": "karena",
+  "jenis": "harf"
+ },
+ {
+  "ar": "كَمَا",
+  "arti": "sebagaimana",
+  "jenis": "harf"
+ },
+ {
+  "ar": "بَلْ",
+  "arti": "bahkan / melainkan",
+  "jenis": "harf"
+ },
+ {
+  "ar": "إِلَّا",
+  "arti": "kecuali",
+  "jenis": "harf"
+ },
+ {
+  "ar": "سَوْفَ",
+  "arti": "akan",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لَيْتَ",
+  "arti": "andai",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لَعَلَّ",
+  "arti": "semoga / barangkali",
+  "jenis": "harf"
+ },
+ {
+  "ar": "يَا",
+  "arti": "wahai",
+  "jenis": "harf"
+ },
+ {
+  "ar": "إِنْ",
+  "arti": "jika",
+  "jenis": "harf"
+ },
+ {
+  "ar": "لَوْ",
+  "arti": "seandainya",
+  "jenis": "harf"
+ },
+ {
+  "ar": "أَلَا",
+  "arti": "ingatlah",
+  "jenis": "harf"
+ },
+ {
+  "ar": "إِذْ",
+  "arti": "ketika (lampau)",
+  "jenis": "harf"
+ },
+ {
+  "ar": "أَيُّ",
+  "arti": "yang mana",
+  "jenis": "isim"
+ },
+ {
+  "ar": "هَؤُلَاءِ",
+  "arti": "mereka ini",
+  "jenis": "isim"
+ },
+ {
+  "ar": "أُولَئِكَ",
+  "arti": "mereka itu",
+  "jenis": "isim"
+ },
+ {
+  "ar": "هُمْ",
+  "arti": "mereka (laki-laki)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "هُنَّ",
+  "arti": "mereka (perempuan)",
+  "jenis": "isim"
+ },
+ {
+  "ar": "أَنْتُمْ",
+  "arti": "kalian (laki-laki)",
+  "jenis": "isim"
+ }
+]
